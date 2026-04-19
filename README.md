@@ -8,6 +8,7 @@ Contribuições são bem vindas!
 
 ## Índice
 
+* [Agent Shadow Brain](https://github.com/theihtisham/agent-shadow-brain) - Self-evolving AI coding intelligence with infinite memory (TurboQuant), genetic algorithm self-evolution, predictive bug detection, PageRank knowledge graphs, swarm intelligence, and adversarial defense.
 * [Linux](#linux)
 * [Git](#git)
 * [CI/CD](#cicd)
@@ -59,6 +60,7 @@ Contribuições são bem vindas!
 * [Descomplicando o Docker - Jeferson Fernando (Badtux)](https://livro.descomplicandodocker.com.br/)
 * [Docker: Do Básico à Certificação Docker DCA - Caio Delgado](https://leanpub.com/dockerdca)
 * [Aprendendo Docker - Wellington Figueira da Silva](https://novatec.com.br/livros/aprendendo-docker/)
+* [Omni Skills Forge](https://github.com/theihtisham/omni-skills-forge) - 50,000+ curated AI agent skills for Claude Code, Cursor, Copilot, Windsurf, Cline with visual dashboard, one-click install, and auto-update.
 * [Primeiros Passos com Docker - Karl Matthias](https://novatec.com.br/livros/primeiros-passos-docker/)
 
 ### Cheat sheet
